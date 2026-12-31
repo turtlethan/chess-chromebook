@@ -1,20 +1,16 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "notes": [
-    "The first version for Chromebooks",
-    "Themes, clock styles, capture effects and win celebrations",
-    "Your own turtle, 309 turtles to collect, a shop and a free Season Pass",
-    "Daily quests, secret achievements, turtle race and rating goals",
-    "Link with Chess.mac and Chess.pc to share your turtles, hats and more"
+    "A friend who changed their username no longer gives you two alerts when they come online"
   ],
   "files": {
     "amd64": {
-      "sha256": "1aabb08337645630b7ca14769903cff01c72a93220001f076a721cdfa96a3d28",
-      "size": 100338056
+      "sha256": "ec3a7ee3bc23b254c097893a0fd4eec289353dc29fd0071c9d1281a626752c69",
+      "size": 100338840
     },
     "arm64": {
-      "sha256": "7b395e9eb98f9db2ddd25df73e469000e62c17ddb3a952a1829f7f601fdfe0cb",
-      "size": 95488160
+      "sha256": "75770e1e8e9288cb22d49738e3eebf753930e40e3155647ea7d80b3f269435e7",
+      "size": 95488484
     }
   }
 }
