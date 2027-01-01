@@ -1,16 +1,16 @@
 {
-  "version": "1.0.1",
+  "version": "1.1.0",
   "notes": [
-    "A friend who changed their username no longer gives you two alerts when they come online"
+    "A whole new opening: your own turtle dives onto a chess board, the squares light up in a wave of color, the letters of the logo burst out and your turtle flips onto them. Click to skip it"
   ],
   "files": {
     "amd64": {
-      "sha256": "ec3a7ee3bc23b254c097893a0fd4eec289353dc29fd0071c9d1281a626752c69",
-      "size": 100338840
+      "sha256": "6c623701911d9be954290c7bf4ae4ab7038f9fdee585f3dd4f3ed49ff02b4ec1",
+      "size": 100344812
     },
     "arm64": {
-      "sha256": "75770e1e8e9288cb22d49738e3eebf753930e40e3155647ea7d80b3f269435e7",
-      "size": 95488484
+      "sha256": "3fa84bbe3f5e78b8ed681df99233ba710709b5d435eb83e9f36d651ea01d3513",
+      "size": 95494300
     }
   }
 }
